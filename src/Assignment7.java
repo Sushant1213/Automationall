@@ -20,7 +20,7 @@ public class Assignment7 {
 		System.out.println(table.findElements(By.tagName("tr")).size());
 		System.out.println(table.findElements(By.tagName("th")).size());
 		System.out.println(table.findElements(By.tagName("tr")).get(0).findElements(By.tagName("th")).size());
-		List<WebElement> secondrow=table.findElements(By.tagName("tr")).get(2).findElements(By.tagName("td"));
+		List<WebElement> secondrow=table.findElements(By.tagName("tr")).get(2).findElements(By.tagName("td")); //.table-display tr:nth-child(3) td
      	System.out.println(secondrow.get(0).getText());
      	System.out.println(secondrow.get(1).getText());
     	System.out.println(secondrow.get(2).getText());
